@@ -1,9 +1,9 @@
 cask "deepseek-harness" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.39.1"
-  sha256 arm:   "3a727d8e6c0ed509c745b04446228398674f69cf6626dedf44efa825e21f5c13",
-         intel: "600eeae4dbfa27d0f322ce87a4efe67b4f0d450b43f3338895553c087b4463e1"
+  version "0.39.2"
+  sha256 arm:   "71487fdfdcdd9b9a824ed81722bb296e5c4e3576223195abe00a8800e55c37b1",
+         intel: "c1285721ba1b7b008e3940f6b732e8b521b44fd364cb87e3fa2f0bcd8981ce2d"
 
   url "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v#{version}/Deepseek.Harness.Desktop_#{version}_#{arch}.dmg"
   name "Deepseek Harness Desktop"
